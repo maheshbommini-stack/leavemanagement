@@ -1,0 +1,153 @@
+/* =========================
+   General
+========================= */
+
+body {
+    background-color: #f5f7fb;
+    font-family: Arial, sans-serif;
+    color: #212529;
+}
+
+
+/* =========================
+   Login & Register
+========================= */
+
+.login-page {
+    background: linear-gradient(
+        135deg,
+        #2563eb,
+        #4f46e5
+    );
+}
+
+
+.login-card {
+    border: none;
+    border-radius: 15px;
+}
+
+
+.login-card h2 {
+    font-weight: 700;
+}
+
+
+.form-control,
+.form-select {
+    border-radius: 8px;
+    padding: 10px 12px;
+}
+
+
+.form-control:focus,
+.form-select:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 0.2rem rgba(37, 99, 235, 0.15);
+}
+
+
+/* =========================
+   Buttons
+========================= */
+
+.btn {
+    border-radius: 8px;
+}
+
+
+.btn-primary {
+    background-color: #2563eb;
+    border-color: #2563eb;
+}
+
+
+.btn-primary:hover {
+    background-color: #1d4ed8;
+    border-color: #1d4ed8;
+}
+
+
+/* =========================
+   Cards
+========================= */
+
+.card {
+    border: none;
+    border-radius: 12px;
+}
+
+
+.dashboard-card {
+    transition: 0.3s;
+}
+
+
+.dashboard-card:hover {
+    transform: translateY(-5px);
+}
+
+
+/* =========================
+   Navbar
+========================= */
+
+.navbar {
+    padding: 15px 0;
+}
+
+
+.navbar-brand {
+    font-size: 20px;
+}
+
+
+/* =========================
+   Tables
+========================= */
+
+.table {
+    margin-bottom: 0;
+}
+
+
+.table th {
+    white-space: nowrap;
+}
+
+
+.table td {
+    vertical-align: middle;
+}
+
+
+/* =========================
+   Badges
+========================= */
+
+.badge {
+    padding: 7px 10px;
+    border-radius: 6px;
+}
+
+
+/* =========================
+   Mobile
+========================= */
+
+@media (max-width: 768px) {
+
+    .navbar-brand {
+        font-size: 16px;
+    }
+
+    .container {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+
+    .table {
+        font-size: 14px;
+    }
+
+}
